@@ -14,6 +14,13 @@ Open the app on port 3000. Set `PORT` to change the listening port or `SENTINEL_
 - **Request lab** records simulated signature matches and evaluates traffic bursts through the same decision and logging pipeline.
 - **Practical guide** provides the experiment procedure and a browser-local notes editor with a text download.
 
+## Project submission
+
+- [Detailed project report](docs/sentinelshield-detailed-report.pdf)
+- [GitHub Pages demo](https://vjdino4.github.io/sentinelshield/)
+
+GitHub Pages runs the dashboard and classroom request lab in the browser and stores demo events locally. Run the Python service for live HTTP inspection and SQLite logging.
+
 ## HTTP inspection
 
 ```sh

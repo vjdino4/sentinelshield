@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SentinelShield | Security Operations</title>
+<link rel="stylesheet" href="./app.css"><script src="./pages-demo.js" defer></script><script src="./app.js" defer></script>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand"><span class="brand-mark" data-icon="shield"></span><div>Sentinel<span>Shield</span><small>SECURITY OPERATIONS</small></div></div>
+  <div class="nav-label">MONITOR</div>
+  <nav aria-label="Main navigation">
+    <button class="nav active" data-page="overview"><i data-icon="grid"></i>Overview</button>
+    <button class="nav" data-page="events"><i data-icon="list"></i>Event log</button>
+    <button class="nav" data-page="rules"><i data-icon="shield"></i>Detection rules</button>
+  </nav>
+  <div class="nav-label lab-label">PRACTICAL WORK</div>
+  <nav aria-label="Practical work">
+    <button class="nav" data-page="lab"><i data-icon="flask"></i>Request lab</button>
+    <button class="nav" data-page="guide"><i data-icon="book"></i>Practical guide</button>
+  </nav>
+  <div class="rail-footer"><span class="status-dot"></span><div>Monitoring active<small>Classroom workspace</small></div></div>
+</aside>
+<main>
+  <header class="top"><span>Workspace <b>/</b> <strong id="crumb">Overview</strong></span><span class="environment"><i class="status-dot"></i> Browser-only demo</span></header>
+  <div class="content" id="content" aria-live="polite"></div>
+</main>
+<dialog id="detail"></dialog>
+</body>
+</html>
